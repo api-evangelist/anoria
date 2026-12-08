@@ -72,6 +72,10 @@ Anoria is a Y Combinator (Spring 2026) human-interaction company building a wear
 
 Everything profiled for Anoria is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/anoria/](https://apis.io/providers/anoria/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Anoria API](https://apis.io/apis/anoria/anoria-api/) — Anoria does not publish a public developer API, SDK, or documentation. The company provides a wearable device service accessed via proprietary apps.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
@@ -88,10 +92,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.anoria.com)
 - [Sign up](https://www.anoria.com)
+- [Terms of service](https://www.anoria.com/terms)
+- [Privacy policy](https://www.anoria.com/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 6.3** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 5.1** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -100,7 +106,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 0.0 |
-| Access clarity | 13.2 |
+| Access clarity | 10.6 |
 
 **Agent readiness 0.0** — human-only
 
@@ -125,8 +131,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 4.3** — Health
+**Regulatory alignment 0.0** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/anoria/](https://apis.io/providers/anoria/).
 
